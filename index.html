@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hula is Life Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="top-bar-heading">
+            <p>Shipping for US Orders $200+</p>
+        </div>
+    </div>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="burger">
+                <button id="burger-btn" class="burger-btn">&#9776;</button>
+            </div>
+            <div class="nav_left">
+                <img src="imgs/hula.png" alt="">
+            </div>
+            <div class="nav_center">
+                <ul>
+                    <li><a href="#" class="active">home</a></li>
+                    <li><a href="product.html">collection</a></li>
+                    <li><a href="product.html">clothing</a></li>
+                    <li><a href="product.html">accessories</a></li>
+                    <li><a href="product.html">new</a></li>
+                    <li><a href="product.html">sale</a></li>
+                    <li><a href="product.html">extras</a></li>
+                </ul>
+                <div class="nav_right">
+                    <img src="imgs/Mask group (2).png" alt="">
+                    <img src="imgs/Mask group (1).png" alt="">
+                    <img src="imgs/Mask group.png" alt="">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const btn = document.getElementById("burger-btn");
+        const ul = document.querySelector(".nav_center ul");
+
+        btn.addEventListener("click", () => {
+            ul.classList.toggle("showdata");
+            btn.classList.toggle("active");
+
+
+            if (ul.classList.contains("showdata")) {
+                btn.innerHTML = "&#10005;"; // ✕ cross
+            } else {
+                btn.innerHTML = "&#9776;";  // ☰ burger
+            }
+        });
+    </script>
+
+
+
+    <div class="hero_container">
+        <div class="main_hero">
+            <div class="left_hero">
+                <div class="left_flower">
+                    <img src="imgs/Isolation_Mode.png" alt="">
+                </div>
+                <div class="mid_image">
+                    <img src="imgs/Hula_Glow-3_x1024 2.png" alt="">
+                </div>
+                <div class="right_flower">
+                    <img src="imgs/Isolation_Mode.png" alt="">
+                </div>
+            </div>
+            <div class="hero_content">
+                <p class="hero_para">Hula is the language of the heart<span>, therefore the heartbeat of the Hawaiian
+                        people.</span></p>
+                <p class="king">~ King David Kalākaua</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section_1">
+        <div class="main_section">
+            <div class="top_border">
+                <img src="imgs/Group 1000004724.png" alt="">
+            </div>
+            <div class="shop_category">
+                <img src="imgs/Layer_1.png" alt="">
+                <h2>Shop by Category</h2>
+            </div>
+
+
+            <div class="swiper swiper-one">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl1.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Nullam sed lacus</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl2.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Maecenas tempus</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl3.jpg" alt="">
+                                </div>
+                                <button class="card-btn">tristique est</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl4.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Quisque sit amet</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl5.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Pellentesque ipsum</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl1.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Nullam sed lacus</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl2.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Maecenas tempus</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl3.jpg" alt="">
+                                </div>
+                                <button class="card-btn">tristique est</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl4.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Quisque sit amet</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/girl5.jpg" alt="">
+                                </div>
+                                <button class="card-btn">Pellentesque ipsum</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="custom-prev custom-prev-one"> ← </div>
+                <div class="custom-next custom-next-one"> → </div>
+            </div>
+
+
+            <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+            <script>
+                var swiper1 = new Swiper('.swiper-one', {
+                    rewind: true,
+                    centeredSlides: true,   // ✅ VERY IMPORTANT
+                    slidesPerView: 5,
+                    navigation: {
+                        nextEl: '.custom-next',
+                        prevEl: '.custom-prev',
+                    },
+
+                    mousewheel: {
+                        invert: false,
+                        forceToAxis: true
+                    },
+
+                    spaceBetween: 30,
+                    slidesPerView: 5,
+                    breakpoints: {
+                        0: {
+                            slidesPerView: 1, spaceBetween: 10, initialSlide: 2
+                        },
+                        650: {
+                            slidesPerView: 3, spaceBetween: 10, initialSlide: 2
+                        },
+                        1023: {
+                            slidesPerView: 5, spaceBetween: 10, initialSlide: 2
+                        }
+                    }
+                });
+            </script>
+
+
+            <div class="bottom_images_section1">
+                <div class="bottom_left_image">
+                    <div class="dress_image">
+                        <img src="imgs/dress.jpg" alt="">
+                    </div>
+                    <div class="left_image_para">
+                        <p>Etiam vitae neque laoreet</p>
+                        <a href="#">shop all womens</a>
+                    </div>
+                </div>
+                <div class="bottom_right_image">
+                    <div class="man_image">
+                        <img src="imgs/man.jpg" alt="">
+                    </div>
+                    <div class="right_image_para">
+                        <p>Etiam vitae neque laoreet</p>
+                        <a href="#">shop all mens</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hula_life_container">
+        <div class="main_hula_life">
+            <div class="hula_life_top">
+                <img src="imgs/Group 29.png" alt="">
+            </div>
+
+            <div class="hula_life_bottom">
+                <img src="imgs/Group 29.png" alt="">
+            </div>
+
+            <div class="hula_right_image3">
+                <img src="imgs/Layer_2.png" alt="">
+            </div>
+
+            <div class="hula_life_center">
+                <div class="hula_life_left">
+                    <img src="imgs/Layer_1 (1).png" alt="">
+                </div>
+                <div class="hula_life_content">
+                    <div class="hula_life_heading">
+                        <h3>ABOUT</h3>
+                        <h2>HULA IS LIFE</h2>
+                    </div>
+                    <div class="hula_life_para">
+                        <p class="hula-life-para1">My name is Gabe Spencer, owner and founder of Hula is Life clothing
+                            apparel, a lifestyle
+                            brand joining lovers of hula and Hawaiʻi, across the world. My passion for hula started in
+                            2010 when I joined Ke Leo O Laka I Ka Hikina O Ka Lā and learned from Kumu hula, Kaleo
+                            Trinidad. After 3 months of not knowing how to do any hula basics, I was able to make the
+                            line and dance at my first Merrie Monarch competition. Since then, I've been able to perform
+                            and travel the world, as well as connect and build friendships with other hula dancers,
+                            Kumu, and musicians.</p>
+                        <p>  In the hula world, the saying "hula is life" is a common one and a lot of people who dance
+                            hula can relate to how true this saying is. That is why I have a passion to create designs
+                            that embody all aspects of hula, Hawaiʻi, and our culture so that we can represent and share
+                            our love for hula from wherever we are.</p>
+                        <span>For the most part, I am a one-man shop and do everything on my own. But I have wonderful
+                            hula friends and family who continuously help with the brainstorming process of it all. Hula
+                            is Life is a print-on-demand online store. I design, heat press, and create shipping labels
+                            all from my home.</span>
+                    </div>
+                </div>
+                <div class="hula_life_right">
+                    <div class="hula_right_image1">
+                        <img src="imgs/Maui_Wedding-13_480x480 1.png" alt="">
+                    </div>
+                    <div class="hula_right_image2">
+                        <img src="imgs/Rectangle 52.png" alt="">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="bestseller_section">
+        <div class="bestseller_container">
+            <div class="shop_bestseller">
+                <img src="imgs/Layer_1.png" alt="">
+                <h2>Our bestsellers</h2>
+            </div>
+            <div class="bestseller_images">
+                <div class="bestseller-card">
+                    <div class="img-box">
+                        <img src="imgs/1.jpg" alt="Dress">
+                    </div>
+
+                    <div class="content">
+                        <div class="content_para">
+                            <h4>NULLAM SED LACUS</h4>
+                            <p>In hac habitasse platea dictumst.</p>
+                        </div>
+
+                        <span class="price">$32</span>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <div class="img-box">
+                        <img src="imgs/2.png" alt="Dress">
+                    </div>
+
+                    <div class="content">
+                        <div class="content_para">
+                            <h4>NULLAM SED LACUS</h4>
+                            <p>In hac habitasse platea dictumst.</p>
+                        </div>
+
+                        <span class="price">$32</span>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <div class="img-box">
+                        <img src="imgs/3.jpg" alt="Dress">
+                    </div>
+
+                    <div class="content">
+                        <div class="content_para">
+                            <h4>NULLAM SED LACUS</h4>
+                            <p>In hac habitasse platea dictumst.</p>
+                        </div>
+
+                        <span class="price">$32</span>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <div class="img-box">
+                        <img src="imgs/4.png" alt="Dress">
+                    </div>
+
+                    <div class="content">
+                        <div class="content_para">
+                            <h4>NULLAM SED LACUS</h4>
+                            <p>In hac habitasse platea dictumst.</p>
+                        </div>
+
+                        <span class="price">$32</span>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <div class="img-box">
+                        <img src="imgs/5.jpg" alt="Dress">
+                    </div>
+
+                    <div class="content">
+                        <div class="content_para">
+                            <h4>NULLAM SED LACUS</h4>
+                            <p>In hac habitasse platea dictumst.</p>
+                        </div>
+
+                        <span class="price">$32</span>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+
+                    const slider = document.querySelector('.bestseller_images');
+                    if (!slider) return;
+
+                    /* ---- WRAP SLIDER ---- */
+                    const wrapper = document.createElement('div');
+                    wrapper.className = 'bestseller-slider-wrapper';
+                    slider.parentNode.insertBefore(wrapper, slider);
+                    wrapper.appendChild(slider);
+
+                    /* ---- BUTTONS ---- */
+                    const prevBtn = document.createElement('button');
+                    const nextBtn = document.createElement('button');
+
+                    prevBtn.className = 'bestseller-btn prev';
+                    nextBtn.className = 'bestseller-btn next';
+
+                    prevBtn.innerHTML = '&#10094;';
+                    nextBtn.innerHTML = '&#10095;';
+
+                    wrapper.appendChild(prevBtn);
+                    wrapper.appendChild(nextBtn);
+
+                    const cards = slider.querySelectorAll('.bestseller-card');
+                    const total = cards.length;
+                    let index = 0;
+
+                    function visibleCount() {
+                        if (window.innerWidth <= 600) return 1;
+                        if (window.innerWidth <= 1023) return 3;
+                        return total;
+                    }
+
+                    function updateSlider() {
+                        const visible = visibleCount();
+
+                        if (visible === total) {
+                            slider.style.transform = 'translateX(0)';
+                            return;
+                        }
+
+                        if (index > total - visible) index = 0;
+                        if (index < 0) index = total - visible;
+
+                        const move = (100 / visible) * index;
+                        slider.style.transform = `translateX(-${move}%)`;
+                    }
+
+                    nextBtn.addEventListener('click', () => {
+                        index++;
+                        updateSlider();
+                    });
+
+                    prevBtn.addEventListener('click', () => {
+                        index--;
+                        updateSlider();
+                    });
+
+                    window.addEventListener('resize', () => {
+                        index = 0;
+                        updateSlider();
+                    });
+
+                    updateSlider();
+                });
+            </script>
+
+
+            <section class="lifestyle">
+                <div class="lifestyle-container">
+                    <img src="imgs/OBJECTS (1).png" alt="" class="object-img">
+                    <img src="imgs/flower.png" alt="" class="flower-img">
+
+                    <div class="lifestyle-top-container">
+                        <h2 class="lifestyle-top-heading">More than fashion — it’s a lifestyle rooted in <br>
+                            tradition.
+                        </h2>
+
+                        <div class="lifestyle-right-box">
+                            <img src="imgs/OBJECTS.png" alt="" class="leaf-img">
+                            <img src="imgs/f18532b9395cefd81a2427f7017a3e4b88a46942.png" alt="" class="girl-img">
+
+                        </div>
+                    </div>
+
+                    <div class="lifestyle-bottom-container">
+                        <div class="lifestyle-bottom-heading">
+                            <h2>hULA iS lIFE</h2>
+                            <p>Reveal your radiance with our transformative dermatology treatments.</p>
+                            <a href="#">Discover →</a>
+                        </div>
+                        <div class="lifestyle-bottom-right">
+                            <img src="imgs/3b2bb4fef1453794ee5deedc483d36c84183f686.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="life_style_bottom">
+                <div class="life_style_bottom_imgs">
+                    <img src="imgs/Brand01.png" alt="">
+                    <img src="imgs/Brand02.png" alt="">
+                    <img src="imgs/Brand03.png" alt="">
+                    <img src="imgs/Brand04.png" alt="">
+                    <img src="imgs/Brand05.png" alt="">
+                </div>
+
+            </div>
+
+            <section class="brand_container">
+                <div class="brand_left-side">
+                    <div class="brand_heading">
+                        <h2>More Than a Brand—It’s a Lifestyle</h2>
+
+                    </div>
+                    <div class="brand_content">
+                        <div class="brand_content-left">
+                            <img src="imgs/5e83a0253c9d304208c7a3351660263c1328569b.png" alt="">
+                        </div>
+                        <div class="brand_content_right">
+                            <p>At Hula is Life, every piece is more than clothing — it’s a story. A tribute to our
+                                roots, culture, and the beauty of everyday island life. We design with intention,
+                                honoring tradition while celebrating modern Hawaiian living.</p>
+                            <h3>Crafted with Hola. Worn with Pride</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="brand_right-side">
+                    <div class="brand_right_image">
+                        <img src="imgs/f31272cc208272464e561d43926607779923cef6.jpg" alt="">
+                    </div>
+                    <h3>Island heritage woven into everyday elegance</h3>
+                    <a href="#">Explore More</a>
+                </div>
+
+            </section>
+
+            <div class="rooted_style_container">
+                <div class="rooted_left-side">
+                    <div class="rooted_img">
+                        <img src="imgs/Rectangle 478.png" alt="">
+                    </div>
+                    <h2>Rooted in Style, Designed for You</h2>
+                </div>
+                <div class="rooted_right-side">
+                    <p>Inspired by generations past, created for the way you move today — soft silhouettes, natural
+                        fibers, and timeless Hola.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="hula-life-area">
+        <div class="hula-main-container">
+            <div class="hula-life-marquee">
+                <span>HULA IS LIFE&nbsp;&nbsp;HULA IS LIFE</span>
+            </div>
+
+            <div class="hula-life-images">
+                <div class="hula-img-one">
+                    <img src="imgs/Images.png">
+                </div>
+                <div class="hula-img-two">
+                    <img src="imgs/5f14395c01ee7f61e8151ff2e056b1d9e63f7f1e.png">
+                </div>
+                <div class="hula-img-three">
+                    <img src="imgs/Images (2).png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="shirt_section">
+        <div class="shirt_container">
+            <div class="shirt_left-side">
+                <div class="shirt_heading">
+                    <h2>Enjoy your favorite Shirts</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut pulvinar lectus eros, nec accumsan ex
+                        semper ac. Integer sollicitudin mi a velit condimentum, quis accumsan nisi scelerisque. In
+                        accumsan nunc sit amet neque interdum efficitur.</p>
+                </div>
+                <div class="shirt_table">
+                    <div class="table_box active">
+                        <h2 class="table_box-num2">01</h2>
+                        <h2 class="table_box-text2">Etiam vitae neque </h2>
+                    </div>
+                    <div class="table_box">
+                        <h2 class="table_box-num2">02</h2>
+                        <h2 class="table_box-text2">Etiam vitae neque laoreet</h2>
+                    </div>
+                    <div class="table_box">
+                        <h2 class="table_box-num2">03</h2>
+                        <h2 class="table_box-text2">Etiam vitae neque laoreet</h2>
+                    </div>
+                    <div class="table_box">
+                        <h2 class="table_box-num2">04</h2>
+                        <h2 class="table_box-text2">Etiam vitae neque laoreet</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="shirt_right-side">
+                <img src="imgs/cf59064a4155cf8c160300d7e716e24f8cc89fca.png" alt="">
+                <a href="#">shop all mens</a>
+            </div>
+        </div>
+    </section>
+    <script>
+  const boxes = document.querySelectorAll('.table_box');
+
+  boxes.forEach(box => {
+    box.addEventListener('click', () => {
+
+      // pehle sab se active hatao
+      boxes.forEach(b => b.classList.remove('active'));
+
+      // jis par click hua usay active banao
+      box.classList.add('active');
+
+    });
+  });
+</script>
+
+    <div class="shirt_border">
+        <div class="border-image">
+            <img src="imgs/Group 29.png" alt="">
+        </div>
+    </div>
+
+    <section class="video-section">
+        <img src="imgs/Group 33.png" class="flower left">
+        <img src="imgs/Group 32.png" class="flower right">
+
+        <div class="slider-wrapper">
+            <button class="arrow left-arrow">&#8249;</button>
+
+            <div class="slider">
+                <div class="slider-track">
+
+                    <div class="card">
+                        <span class="play"><img src="imgs/Group 1000004706.png" alt=""></span>
+                    </div>
+
+                    <div class="card">
+                        <span class="play"><img src="imgs/Group 1000004706.png" alt=""></span>
+                    </div>
+
+                    <div class="card">
+                        <span class="play"><img src="imgs/Group 1000004706.png" alt=""></span>
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="arrow right-arrow">&#8250;</button>
+        </div>
+    </section>
+
+    <script>/* ===== SLIDER 2 – VIDEO / CARD SLIDER ===== */
+        const slider2 = document.querySelector('.slider-wrapper'); // wrapper scope
+
+        const track2 = slider2.querySelector('.slider-track');
+        const cards2 = slider2.querySelectorAll('.card');
+        const leftBtn2 = slider2.querySelector('.left-arrow');
+        const rightBtn2 = slider2.querySelector('.right-arrow');
+
+        let index2 = 0;
+
+        function visibleCards2() {
+            if (window.innerWidth <= 576) return 1.5;   // Mobile
+            if (window.innerWidth <= 992) return 2;   // Tablet
+            return 3;                                 // Desktop
+        }
+
+        function updateSlider2() {
+            const gap = window.innerWidth <= 576 ? 0 : 24;
+            const cardWidth = cards2[0].offsetWidth;
+            track2.style.transform = `translateX(-${index2 * (cardWidth + gap)}px)`;
+        }
+
+        // RIGHT button
+        rightBtn2.addEventListener('click', () => {
+            index2++;
+            if (index2 > cards2.length - 1) index2 = 0; // loop
+            updateSlider2();
+        });
+
+        // LEFT button
+        leftBtn2.addEventListener('click', () => {
+            index2--;
+            if (index2 < 0) index2 = cards2.length - 1; // loop
+            updateSlider2();
+        });
+
+        window.addEventListener('resize', updateSlider2);
+        updateSlider2();
+    </script>
+
+
+    <section class="our_client">
+        <div class="client_top-border">
+            <img src="imgs/Group 1000004724.png" alt="">
+        </div>
+
+        <section class="testimonial-section">
+            <div class="testimonial-content">
+                <div class="our_client-heading">
+                    <img src="imgs/Layer_1.png" alt="">
+                    <h2>WHAT OUR CLIENT SAYS</h2>
+                </div>
+                <div class="stars">★★★★★</div>
+                <div class="our_client-para">
+                    <p>In hac habitasse platea dictumst. Donec vitae mollis nunc. Morbi interdum nunc sed nibh convallis
+                        molestie. Morbi vitae porttitor felis. Interdum et malesuada fames</p>
+                </div>
+                <span class="name">-James band</span>
+            </div>
+        </section>
+
+    </section>
+
+    <section class="question-section">
+        <div class="question-container">
+            <div class="question-left-image">
+                <img src="imgs/Group 33.png" alt="">
+            </div>
+            <div class="question-right-image">
+                <img src="imgs/flower3.png" alt="">
+            </div>
+
+            <div class="faq-container-heading">
+                <h2>Questions? We’ve got answers.</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the benefits of air drying?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air drying saves energy, helps clothes last longer, and is better for the environment.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is air-dried food safe?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, air-dried food is safe when it is dried and stored properly.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What temperature do you use to air-dry your food?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air-dried food is dried at low temperatures using natural air or gentle airflow.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is your food 'complete and balanced'?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, our food is complete and balanced.
+                        It contains the right mix of nutrients needed for daily health.
+                        The air-drying process helps keep vitamins and minerals intact.
+                        Each recipe is carefully prepared to support overall well-being.
+                        This makes the food both healthy and nutritious.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How should I transition my dog over to your food?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Start by mixing a small amount of our food with your dog’s current food.
+                        Slowly increase the amount over 7 to 10 days.
+                        This helps your dog’s stomach adjust comfortably.
+                        Always provide fresh water during the transition.
+                        If your dog has a sensitive stomach, transition more slowly.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does air-dried dog food stay fresh?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air-dried dog food stays fresh for several months when stored properly.
+                        Keep it in a cool, dry place and sealed tightly.
+                        Exposure to air or moisture can reduce its shelf life.
+                        Always check the expiration date on the package.
+                        Proper storage helps maintain flavor, nutrients, and safety.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long will a bag of Front of the Pack food last me?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The duration a bag lasts depends on your dog’s size and daily portions.
+                        Smaller dogs will finish it more slowly, larger dogs faster.
+                        Follow the feeding guidelines on the package for best results.
+                        Store the food properly to keep it fresh throughout.
+                        This ensures your dog gets consistent nutrition every day.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+
+        const faqQuestions = document.querySelectorAll(".faq-question");
+
+        faqQuestions.forEach(question => {
+            question.addEventListener("click", () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector(".icon");
+
+                if (answer.classList.contains("show")) {
+                    answer.classList.remove("show");
+                    icon.textContent = "+";
+                } else {
+                    answer.classList.add("show");
+                    icon.textContent = "−";
+                }
+            });
+        });
+
+    </script>
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-left">
+                    <img src="imgs/hula.png" alt="">
+                    <p>Curabitur at lacus tincidunt, porttitor ipsum sed, mollis tellus. Cras ante lorem, dapibus eu
+                        lorem ut, volutpat iaculis lectus.</p>
+                </div>
+                <div class="footer-right">
+                    <h2>Join our HULA</h2>
+                    <input type="email" class="email" placeholder="Email">
+                    <div class="footer-icons">
+                        <img src="imgs/facebook.png" alt="">
+                        <img src="imgs/insta.png" alt="">
+                        <img src="imgs/picsart.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Size Chart</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Customer order</a></li>
+                </ul>
+                <div class="bottom-icons">
+                    <img src="imgs/Item → Img.png" alt="">
+                    <img src="imgs/Item → Img (1).png" alt="">
+                    <img src="imgs/Item → Img (2).png" alt="">
+                    <img src="imgs/Item → Img (3).png" alt="">
+                    <img src="imgs/Item → Img (4).png" alt="">
+                    <img src="imgs/Item → Img (5).png" alt="">
+                    <img src="imgs/Item → Img (6).png" alt="">
+                    <img src="imgs/Item → Img (7).png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

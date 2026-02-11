@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hula is Life Product Page</title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-heading">
+            <p>Shipping for US Orders $200+</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="burger">
+                <button id="burger-btn" class="burger-btn">&#9776;</button>
+            </div>
+            <div class="nav_left">
+                <img src="imgs/hula.png" alt="">
+            </div>
+            <div class="nav_center">
+                <ul>
+                    <li><a href="about.html">home</a></li>
+                    <li><a href="about.html">collection</a></li>
+                    <li><a href="about.html">clothing</a></li>
+                    <li><a href="about.html">accessories</a></li>
+                    <li><a href="about.html">new</a></li>
+                    <li><a href="about.html">sale</a></li>
+                    <li><a href="about.html">extras</a></li>
+                </ul>
+                <div class="nav_right">
+                    <img src="imgs/Mask group (2).png" alt="">
+                    <img src="imgs/Mask group (1).png" alt="">
+                    <img src="imgs/Mask group.png" alt="">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const btn = document.getElementById("burger-btn");
+        const ul = document.querySelector(".nav_center ul");
+
+        btn.addEventListener("click", () => {
+            ul.classList.toggle("showdata");
+            btn.classList.toggle("active");
+
+
+            if (ul.classList.contains("showdata")) {
+                btn.innerHTML = "&#10005;"; // ✕ cross
+            } else {
+                btn.innerHTML = "&#9776;";  // ☰ burger
+            }
+        });
+    </script>
+
+    <div class="product-page">
+
+        <div class="left-section">
+            <div class="thumbnails">
+                <img src="imgs2/Container.png" class="thumb active">
+                <img src="imgs/2.png" class="thumb">
+                <img src="imgs/3.jpg" class="thumb">
+            </div>
+
+            <div class="product-image">
+                <img id="mainImage" src="imgs2/Container.png" alt="Dress">
+            </div>
+
+        </div>
+        <div class="product-info">
+
+            <h1>Nullam sed lacus</h1>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐ <span>100+ reviews</span>
+            </div>
+
+            <h2 class="price">$21.99</h2>
+
+            <p class="desc">
+                A breezy, lightweight dress inspired by island ease—perfect for sun-filled days,
+                casual outings, and effortless elegance.
+            </p>
+
+            <ul>
+                <li>Soft, breathable fabric for all-day comfort</li>
+                <li>Flowy silhouette with flattering fit</li>
+                <li>Ideal for beach days or casual wear</li>
+            </ul>
+
+            <div class="size-box">
+                <p class="label">SELECT SIZE</p>
+                <div class="sizes">
+                    <button class="size-btn active">XS</button>
+                    <button class="size-btn">S</button>
+                    <button class="size-btn">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+                    <button class="size-btn">2XL</button>
+                    <button class="size-btn">3XL</button>
+                </div>
+            </div>
+            <div class="quantity-box">
+                <p>Quantity</p>
+                <div class="quantity">
+                    <button class="quantity-btn" id="minus">-</button>
+                    <span id="qty">1</span>
+                    <button class="quantity-btn" id="plus">+</button>
+
+                    <button class="add-cart" id="addToCart">add to cart</button>
+                </div>
+            </div>
+
+            <button class="buy">buy with  <span>Pay</span></button>
+            <div class="product-icons">
+                <img src="imgs2/paypal.svg" alt="">
+                <img src="imgs2/mastercard-bw.svg" alt="">
+                <img src="imgs2/visa-bw.svg" alt="">
+                <img src="imgs2/gpay.svg" alt="">
+                <img src="imgs2/apple pay.svg" alt="">
+                <img src="imgs2/meta.svg" alt="">
+                <img src="imgs2/Unionpay.svg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // IMAGE GALLERY
+        const thumbs = document.querySelectorAll(".thumb");
+        const mainImage = document.getElementById("mainImage");
+
+        thumbs.forEach(thumb => {
+            thumb.addEventListener("click", () => {
+                thumbs.forEach(t => t.classList.remove("active"));
+                thumb.classList.add("active");
+                mainImage.src = thumb.src;
+            });
+        });
+
+        // SIZE SELECT
+        const sizeBtns = document.querySelectorAll(".size-btn");
+        let selectedSize = "";
+
+        sizeBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                sizeBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                selectedSize = btn.innerText;
+            });
+        });
+
+        // QUANTITY
+        let qty = 1;
+        const qtyText = document.getElementById("qty");
+
+        document.getElementById("plus").onclick = () => {
+            qty++;
+            qtyText.innerText = qty;
+        };
+
+        document.getElementById("minus").onclick = () => {
+            if (qty > 1) {
+                qty--;
+                qtyText.innerText = qty;
+            }
+        };
+
+        // ADD TO CART
+        document.getElementById("addToCart").onclick = () => {
+            if (selectedSize === "") {
+                alert("Please select a size");
+            } else {
+                alert(`Added to cart\nSize: ${selectedSize}\nQty: ${qty}`);
+            }
+        };
+    </script>
+
+    <div class="images-page">
+        <div class="images-container">
+            <div class="image-page-heading">
+                <h2>you may also like</h2>
+                <img src="imgs2/Group 18.png" alt="">
+            </div>
+
+            <div class="swiper swiper-one">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/1.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/2.png" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/3.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/4.png" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/5.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/1.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/2.png" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/3.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/4.png" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-box">
+                            <a href="#">
+                                <div class="card-box-img">
+                                    <img src="imgs/5.jpg" alt="">
+                                </div>
+                                <div class="card-box-content">
+                                    <div class="card-box-heading">
+                                        <h2>Nullam sed lacus</h2>
+                                        <p>In hac habitasse platea dictumst. </p>
+                                    </div>
+                                    <div class="card-box-price">
+                                        <p>$32</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="custom-prev custom-prev-one"> ← </div>
+                <div class="custom-next custom-next-one"> → </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper1 = new Swiper('.swiper-one', {
+            rewind: true,
+            navigation: {
+                nextEl: '.custom-next',
+                prevEl: '.custom-prev',
+            },
+
+            mousewheel: {
+                invert: false,
+                forceToAxis: true
+            },
+
+            spaceBetween: 10,
+            slidesPerView: 5,
+            breakpoints: {
+                0: {
+                    slidesPerView: 1, spaceBetween: 10
+                },
+                767: {
+                    slidesPerView: 3, spaceBetween: 10
+                },
+                1023: {
+                    slidesPerView: 5, spaceBetween: 10
+                }
+            }
+        });
+    </script>
+
+    <div class="slider-page">
+        <div class="slider-section">
+            <div class="slider-page-heading">
+                <h1>Life Style</h1>
+            </div>
+
+            <div class="lifestyle-img-slider">
+                <div class="lifestyle-slider">
+                    <button class="nav prev">←</button>
+
+                    <div class="slider-track">
+                        <div class="slide">
+                            <img src="imgs2/Screenshot 2025-04-16 at 3.26.28 PM 1.png" />
+                        </div>
+                        <div class="slide">
+                            <img src="imgs2/c5f36caffb2cee3ac6706f25ae480e55d1258348.jpg" />
+                        </div>
+                        <div class="slide">
+                            <img src="imgs2/2d8203f68f30ce1e4ca9ae44db8f0a3fd1d3297a.png" />
+                        </div>
+                    </div>
+
+                    <button class="nav next">→</button>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const nextBtn = document.querySelector('.next');
+        const prevBtn = document.querySelector('.prev');
+
+        let index = 2; // start from center image
+
+        function updateSlider() {
+            slides.forEach(slide => {
+                slide.classList.remove('active', 'prev', 'next');
+            });
+
+
+            slides[index].classList.add('active');
+
+            const prev = (index - 1 + slides.length) % slides.length;
+            const next = (index + 1) % slides.length;
+
+            slides[prev].classList.add('next');
+            slides[next].classList.add('prev');
+        }
+
+
+        nextBtn.addEventListener('click', () => {
+            index = (index + 1) % slides.length;
+            updateSlider();
+        });
+
+
+        prevBtn.addEventListener('click', () => {
+            index = (index - 1 + slides.length) % slides.length;
+            updateSlider();
+        });
+
+        updateSlider();
+    </script>
+
+
+
+
+    <section class="lifestyle">
+        <div class="lifestyle-container">
+            <img src="imgs/OBJECTS (1).png" alt="" class="object-img">
+            <img src="imgs/flower.png" alt="" class="flower-img">
+
+            <div class="lifestyle-top-container">
+                <h2 class="lifestyle-top-heading">More than fashion — it’s a lifestyle rooted in <br>
+                    tradition.
+                </h2>
+
+                <div class="lifestyle-right-box">
+                    <img src="imgs/OBJECTS.png" alt="" class="leaf-img">
+                    <img src="imgs/f18532b9395cefd81a2427f7017a3e4b88a46942.png" alt="" class="girl-img">
+
+                </div>
+            </div>
+
+            <div class="lifestyle-bottom-container">
+                <div class="lifestyle-bottom-heading">
+                    <h2>hULA iS lIFE</h2>
+                    <p>Reveal your radiance with our transformative dermatology treatments.</p>
+                    <a href="#">Discover →</a>
+                </div>
+                <div class="lifestyle-bottom-right">
+                    <img src="imgs/3b2bb4fef1453794ee5deedc483d36c84183f686.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="brand-values">
+        <div class="brand-value-box">
+            <div class="brand-value-card">
+                <div class="brand-image">
+                    <img src="imgs2/d0d3e6a8d3b38542c6c04ef5e0e9d19adfa53494.png" alt="">
+                </div>
+                <p>Rooted in Tradition, Inspired <br> by Heritage</p>
+            </div>
+            <div class="brand-value-card">
+                <div class="brand-image">
+                    <img src="imgs2/9296e4bbb5091433e86ad05fe22d9085ddec6b3f.png" alt="">
+                </div>
+                <p>Proudly Native Hawaiian, Woman-Led</p>
+            </div>
+            <div class="brand-value-card">
+                <div class="brand-image">
+                    <img src="imgs2/c05bda4ef90a7ee7f1306f707e28578fa81dbd0a.png" alt="">
+                </div>
+                <p>Supporting Island Communities with Every Purchase</p>
+            </div>
+            <div class="brand-value-card">
+                <div class="brand-image">
+                    <img src="imgs2/3f1e76a822493ae6fd4902cbf0420c78fb8693e6.png" alt="">
+                </div>
+                <p>Crafted with Care, Guided <br> by Values</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="brand-story">
+        <div class="brand-section">
+            <div class="story-row">
+                <div class="story-content story-row-content">
+                    <h2>Rooted in Heritage</h2>
+                    <p>Our designs are inspired by the soul of Hawai‘i — its stories, symbols, and spirit. Each garment
+                        honors the wisdom of our ancestors, keeping cultural traditions alive through wearable art. With
+                        every stitch, we carry forward the legacy of aloha, resilience, and the deep connection to
+                        ʻohana and ʻāina.</p>
+                </div>
+                <div class="story-image story-row-img">
+                    <img src="imgs2/a1badb62a61539be9f3ae7e1651ee2938bfc7cd7.png" alt="">
+                </div>
+            </div>
+
+            <div class="story-row-reverse">
+                <div class="story-image story-reverse-img">
+                    <img src="imgs2/6cd444dd1e28a14fda87ae99b9ac706c3e044123.png" alt="">
+                </div>
+
+                <div class="story-content story-reverse-content">
+                    <h2>Crafted with Intention</h2>
+                    <p>We believe fashion should be thoughtful, ethical, and lasting. That’s why we choose sustainable
+                        materials and mindful practices in every step of our process. Each piece is created with care —
+                        delivering comfort, durability, and a sense of pride that aligns with our values and the spirit
+                        of Hawai‘i.</p>
+                </div>
+            </div>
+        </div>
+        <div class="brand-border">
+            <img src="imgs/Group 29.png" alt="">
+        </div>
+    </div>
+
+    <div class="video-main-section">
+        <div class="video-section">
+            <img src="imgs/Group 33.png" alt="" class="video-left-img">
+            <img src="imgs/Group 32.png" alt="" class="video-right-img">
+
+
+            <div class="video-slides">
+                <div class="swiper swiper-two">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide slider-pic">
+                            <div class="video-box">
+                                <img src="imgs/Group 1000004706.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                     <div class="custom-prev custom-prev-two"> &#10094; </div>
+                     <div class="custom-next custom-next-two"> &#10095; </div>
+
+                
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        var swiper2 = new Swiper('.swiper-two', {
+            rewind: true,
+            navigation: {
+                nextEl: '.custom-next-two',
+                prevEl: '.custom-prev-two',
+            },
+
+            mousewheel: {
+                invert: false,
+                forceToAxis: true
+            },
+
+            spaceBetween: 50,
+            slidesPerView: 7, // default (desktop)
+            breakpoints: {
+                0: {
+                    slidesPerView: 1, spaceBetween: 15, initialSlide: 4// mobile
+                },
+                767: {
+                    slidesPerView: 2, spaceBetween: 20, initialSlide: 3 // tablet
+                },
+                1023: {
+                    slidesPerView: 3, spaceBetween: 30, initialSlide: 2  // desktop
+                }
+            }
+        });
+    </script>
+
+    <section class="client-section">
+        <div class="client-top-border">
+            <img src="imgs/Group 1000004724.png" alt="">
+        </div>
+
+        <div class="client-page">
+            <img src="imgs/d5eca9b09d530245c127acd57ef2b9a97d044c7d.png" alt="" class="client-bgc-img">
+            <div class="client-page-section">
+                <div class="client-heading">
+                    <img src="imgs/Layer_1.png" alt="">
+                    <h2>What Our Client Says</h2>
+                </div>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <div class="client-para">
+                    <p>In hac habitasse platea dictumst. Donec vitae mollis nunc. Morbi interdum nunc sed nibh
+                        convallis molestie. Morbi vitae porttitor felis. Interdum et malesuada fames</p>
+                    <span>-James band</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="question-section">
+        <div class="question-container">
+            <div class="question-left-image">
+                <img src="imgs/Group 33.png" alt="">
+            </div>
+            <div class="question-right-image">
+                <img src="imgs/flower3.png" alt="">
+            </div>
+
+            <div class="faq-container-heading">
+                <h2>Questions? We’ve got answers.</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">What are the benefits of air drying?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air drying saves energy, helps clothes last longer, and is better for the environment.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">Is air-dried food safe?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, air-dried food is safe when it is dried and stored properly.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">What temperature do you use to air-dry your food?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air-dried food is dried at low temperatures using natural air or gentle airflow.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">Is your food 'complete and balanced'?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, our food is complete and balanced.
+                        It contains the right mix of nutrients needed for daily health.
+                        The air-drying process helps keep vitamins and minerals intact.
+                        Each recipe is carefully prepared to support overall well-being.
+                        This makes the food both healthy and nutritious.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">How should I transition my dog over to your food?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Start by mixing a small amount of our food with your dog’s current food.
+                        Slowly increase the amount over 7 to 10 days.
+                        This helps your dog’s stomach adjust comfortably.
+                        Always provide fresh water during the transition.
+                        If your dog has a sensitive stomach, transition more slowly.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">How long does air-dried dog food stay fresh?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Air-dried dog food stays fresh for several months when stored properly.
+                        Keep it in a cool, dry place and sealed tightly.
+                        Exposure to air or moisture can reduce its shelf life.
+                        Always check the expiration date on the package.
+                        Proper storage helps maintain flavor, nutrients, and safety.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-qstn">How long will a bag of Front of the Pack food last me?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The duration a bag lasts depends on your dog’s size and daily portions.
+                        Smaller dogs will finish it more slowly, larger dogs faster.
+                        Follow the feeding guidelines on the package for best results.
+                        Store the food properly to keep it fresh throughout.
+                        This ensures your dog gets consistent nutrition every day.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const icon = item.querySelector('.icon');
+
+            question.addEventListener('click', () => {
+
+                // agar ye already open hai
+                if (item.classList.contains('active')) {
+                    item.classList.remove('active');
+                    icon.textContent = '+';
+                    return;
+                }
+
+                // pehle sab close karo
+                faqItems.forEach(faq => {
+                    faq.classList.remove('active');
+                    faq.querySelector('.icon').textContent = '+';
+                });
+
+                // ab sirf current open karo
+                item.classList.add('active');
+                icon.textContent = '−';
+            });
+        });
+    </script>
+
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-left">
+                    <img src="imgs/hula.png" alt="">
+                    <p>Curabitur at lacus tincidunt, porttitor ipsum sed, mollis tellus. Cras ante lorem, dapibus eu
+                        lorem ut, volutpat iaculis lectus.</p>
+                </div>
+                <div class="footer-right">
+                    <h2>Join our HULA</h2>
+                    <input type="email" class="email" placeholder="Email">
+                    <div class="footer-icons">
+                        <img src="imgs/facebook.png" alt="">
+                        <img src="imgs/insta.png" alt="">
+                        <img src="imgs/picsart.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Size Chart</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Customer order</a></li>
+                </ul>
+                <div class="bottom-icons">
+                    <img src="imgs/Item → Img.png" alt="">
+                    <img src="imgs/Item → Img (1).png" alt="">
+                    <img src="imgs/Item → Img (2).png" alt="">
+                    <img src="imgs/Item → Img (3).png" alt="">
+                    <img src="imgs/Item → Img (4).png" alt="">
+                    <img src="imgs/Item → Img (5).png" alt="">
+                    <img src="imgs/Item → Img (6).png" alt="">
+                    <img src="imgs/Item → Img (7).png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
